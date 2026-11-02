@@ -53,7 +53,7 @@ yellow highlight. Search for `class="todo"`:
   protecting about ninety rupees a year. A refund is started within 7 working
   days. All of these are published promises, so a change has to be made in the
   pages and not only in the plan.
-- The **Grievance Officer** is Sarankumar R, named on `/contact/` and in
+- The **Grievance Officer** is Suba R, named on `/contact/` and in
   section 10 of the privacy policy. India's SPDI Rules 2011 want a named
   person rather than a role, which is why it is a name and not "the
   proprietor".
