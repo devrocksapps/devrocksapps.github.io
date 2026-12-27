@@ -25,9 +25,10 @@
   <p class="tagline">
     The short version: Echo itself collects nothing about you, and your
     progress stays on your phone. Echo shows ads from Google AdMob, and Google
-    collects some device data to show them.
+    collects some device data to show them. One optional purchase, Remove ads,
+    is handled by Google Play.
   </p>
-  <p class="updated">Last updated 2 November 2026</p>
+  <p class="updated">Last updated 27 December 2026</p>
 
   <p>
     Echo is a puzzle game for Android made by <strong>DevRocks</strong>, a sole
@@ -38,20 +39,19 @@
   <h2>1. What we collect</h2>
   <div class="note">
     <p>
-      <strong>Nothing.</strong> Echo has no accounts, no analytics of its own
-      and no in-app purchases. We, DevRocks, receive no data about you. The
-      only data that leaves your phone is what the Google ads SDK sends to
-      Google, described in section 2.
+      <strong>Nothing.</strong> Echo has no accounts and no analytics of its
+      own. We, DevRocks, receive no data about you. The only data that leaves
+      your phone is what the ads SDKs send to Google and Unity (section 2) and
+      what Google Play needs for the optional purchase (section 3).
     </p>
   </div>
 
   <h2>2. Ads</h2>
   <p>
     Echo shows ads from <strong>Google AdMob</strong>: a banner along the bottom
-    of the home screen, a full-screen ad now and then when you move on to the
-    next level (never during the first world and
-    never in the middle of a puzzle), and optional videos you can choose to
-    watch for an extra hint, to skip a level or to keep a Daily Loop streak.
+    of the home screen, a full-screen ad now and then between puzzles (never
+    in the middle of one), and optional videos you can choose to watch, for
+    example for an extra hint or to keep a daily streak.
     To show and measure ads, the Google Mobile Ads SDK collects your device's
     advertising ID, approximate location derived from your IP address, and
     information about ad interactions and app performance (for example
@@ -74,53 +74,82 @@
     (Settings → Privacy → Ads, or Google → Ads).
   </p>
 
-  <h2>3. What is kept on your phone</h2>
+  <h2>3. Remove ads (optional purchase)</h2>
+  <p>
+    Echo offers one optional purchase, <strong>Remove ads</strong>, paid once
+    through <strong>Google Play</strong>. It turns off the banner and the
+    full-screen ads; the videos you choose to watch stay available. Google
+    Play handles the whole payment under
+    <a href="https://policies.google.com/privacy">Google's privacy policy</a>,
+    and we never see your payment details. The game only asks Google Play
+    whether your Google account owns Remove ads, so that it comes back by
+    itself on a new phone, and keeps that answer on your phone. For refunds,
+    see <a href="https://support.google.com/googleplay/answer/2479637">Google
+    Play's refund help</a> or write to us.
+  </p>
+
+  <h2>4. What is kept on your phone</h2>
   <p>
     So that you don't lose your place, Echo saves the following in its own
     private storage on your device:
   </p>
   <dl>
     <dt>Progress</dt>
-    <dd>Which levels are unlocked, stars, best tick counts, achievements and
-      your Daily Loop streak.</dd>
+    <dd>Which places are open, your stars, awards and your daily streak.</dd>
     <dt>Settings</dt>
-    <dd>Music, sound, vibration and control preferences, and which tips you
-      have already seen.</dd>
-    <dt>Levels you make</dt>
+    <dd>Music, sound, vibration and reminders, which tips you have already
+      seen, how many ads were shown, and whether Remove ads has been
+      bought.</dd>
+    <dt>Levels you make (versions before 2.0)</dt>
     <dd>Your work in the level editor.</dd>
   </dl>
   <p>
-    None of it identifies you, and none of it is sent anywhere. To remove it,
-    use <strong>Settings → Reset progress</strong> in the game, or uninstall
-    Echo, which deletes everything it stored.
+    None of it identifies you, and none of it is sent to us. If Android backup
+    is turned on for your phone, Android may keep a copy of this save in your
+    own Google account so it can come back on a new phone; DevRocks cannot see
+    it. To remove it, use <strong>Settings → Reset progress</strong> in the
+    game, or uninstall Echo, which deletes everything it stored on the phone.
   </p>
 
-  <h2>4. Sharing a level</h2>
+  <h2>5. Sharing</h2>
   <p>
-    When you share a level from the editor, Echo copies a text code to your
-    clipboard and you decide where to paste it. The code holds only the level's
-    layout and a solution — nothing about you or your device.
+    Share Echo in Settings hands a short text with the game's Google Play link
+    to the app you pick. In versions before 2.0 you can also share a level you
+    made as a text code, which holds only the level's layout and a solution.
+    Neither says anything about you or your device.
   </p>
 
-  <h2>5. Permissions</h2>
+  <h2>6. Permissions</h2>
   <dl>
     <dt>Vibration</dt>
     <dd>For short haptic feedback while you play. You can turn it off in
       Settings.</dd>
     <dt>Internet and network state</dt>
-    <dd>Used only by the Google ads SDK to load ads. The game itself works
-      offline.</dd>
+    <dd>Used by the ads and by Google Play for Remove ads. The game itself
+      works offline.</dd>
+    <dt>Google Play billing</dt>
+    <dd>Lets the game offer Remove ads through Google Play (see section 3).</dd>
     <dt>Advertising ID</dt>
     <dd>Added by the Google ads SDK to show and measure ads (see section 2).</dd>
+    <dt>Start after a restart</dt>
+    <dd>Sets your reminders again after the phone restarts.</dd>
+    <dt>Notifications (optional)</dt>
+    <dd>If you allow it, Echo reminds you up to three times a day while the
+      game is closed: for example that today's puzzle is ready or that your
+      streak ends at midnight. The reminders stop after a week away. They are
+      written and timed by the game on your own phone, from your saved
+      progress. No server is involved and nothing is sent to us or to anyone
+      else. You can switch them off in the game's Settings or in your phone's
+      settings (Settings → Apps → Echo → Notifications).</dd>
   </dl>
 
-  <h2>6. Children</h2>
+  <h2>7. Children</h2>
   <p>
     Echo is meant for players aged 13 and over and is not directed at
     children. Ads are limited to content suitable for general audiences.
   </p>
 
-  <h2>7. Grievances</h2>
+  <h2>8. Grievances</h2>
   <p>
     Complaints and questions about privacy go to the Grievance Officer,
     <strong>Suba R, DevRocks</strong>, at
@@ -128,7 +157,7 @@
     We reply within 7 days. See <a href="/contact/">Contact</a>.
   </p>
 
-  <h2>8. Changes to this policy</h2>
+  <h2>9. Changes to this policy</h2>
   <p>
     If a future version of Echo changes any of the above — for example by
     adding online leaderboards — this page will be updated before that version
