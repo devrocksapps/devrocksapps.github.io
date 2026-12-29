@@ -50,10 +50,11 @@
   <h2>2. Ads</h2>
   <p>
     Driftyard shows ads from <strong>Google AdMob</strong>: a full-screen ad
-    now and then at a calm moment (after a stage is cleared or after every
-    third job, never during the guided start and never while you are towing or
-    lifting), and optional videos you can choose to watch for double pulling
-    power, a doubled pay-office collection, a doubled welcome-back gift or the
+    now and then at a calm moment (after a stage is cleared, after every third
+    job or after a voyage, never during the guided start and never while you
+    are towing or lifting), and optional videos you can choose to watch for a
+    reward: double pulling power, a doubled pay-office collection, welcome-back
+    gift or daily chest, a few minutes with a boat you do not own yet, or the
     last bit of cash for an upgrade. There is no banner. To show and measure
     ads, the Google Mobile Ads SDK collects your device's advertising ID,
     approximate location derived from your IP address, and information about
@@ -111,13 +112,17 @@
 
   <h2>5. Permissions</h2>
   <dl>
-    <dt>Internet and network state</dt>
-    <dd>Used only by the Google ads SDK to load ads. The game itself works
-      offline.</dd>
+    <dt>Internet, network state and basic phone state</dt>
+    <dd>Used only by the Google ads SDK to load ads. Basic phone state is, for
+      example, the kind of mobile network, not your number or your calls. The
+      game itself works offline.</dd>
     <dt>Google Play billing</dt>
     <dd>Lets the game offer Remove ads through Google Play (see section 3).</dd>
     <dt>Advertising ID</dt>
     <dd>Added by the Google ads SDK to show and measure ads (see section 2).</dd>
+    <dt>Keep awake and foreground service</dt>
+    <dd>Added by the Google ads SDK for its own work, for example loading an
+      ad.</dd>
     <dt>Vibration</dt>
     <dd>A short buzz when you hook, lift or buy something. You can switch it
       off in Settings, the gear at the top right.</dd>
